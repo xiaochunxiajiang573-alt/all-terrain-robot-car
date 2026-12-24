@@ -1,0 +1,4 @@
+# Keil MDK build output
+MDK-ARM/car2/
+# Keil per-user GUI state
+*.uvguix.*
